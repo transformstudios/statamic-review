@@ -57,12 +57,12 @@ jobs:
         uses: actions/checkout@v7.0.1
       - name: Update Changelog
         id: update_changelog
-        uses: stefanzweifel/changelog-updater-action@v1.13.3
+        uses: stefanzweifel/changelog-updater-action@v1.13.4
         with:
           latest-version: ${{ needs.get_draft_release.outputs.release_tag }}
           release-notes: ${{ needs.get_draft_release.outputs.release_body }}
       - name: Commit updated CHANGELOG
-        uses: stefanzweifel/git-auto-commit-action@v7.2.1
+        uses: stefanzweifel/git-auto-commit-action@v7.3.1
         with:
           branch: main
           commit_message: Update CHANGELOG
